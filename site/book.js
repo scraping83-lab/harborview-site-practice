@@ -8,6 +8,13 @@ form.addEventListener("submit", (event) => {
   confirmation.hidden = true;
   errorBox.hidden = true;
 
+  if (!email.value.includes("@")) {
+    errorBox.textContent = "Enter a valid email address";
+    errorBox.hidden = false;
+    email.focus();
+    return;
+  }
+
   confirmation.textContent = `Request received. We will email ${email.value} within one working day.`;
   confirmation.hidden = false;
 });
