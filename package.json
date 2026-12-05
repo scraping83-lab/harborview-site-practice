@@ -1,0 +1,12 @@
+{
+  "name": "harborview-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "snapshot": "node scripts/snapshot.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2"
+  }
+}

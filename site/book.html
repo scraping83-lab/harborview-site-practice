@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book an appointment &middot; Harborview Clinic</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="book.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Harborview Clinic</a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="book.html">Book an appointment</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Book an appointment</h1>
+    <form id="booking-form" novalidate>
+      <label for="name">Full name</label>
+      <input id="name" name="name" type="text" autocomplete="name" required>
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" autocomplete="email" required>
+
+      <label for="reason">Reason</label>
+      <select id="reason" name="reason">
+        <option value="checkup">Checkup</option>
+        <option value="travel">Travel health</option>
+        <option value="physio">Physiotherapy</option>
+      </select>
+
+      <button type="submit">Request appointment</button>
+      <p id="form-error" class="alert" role="alert" hidden></p>
+      <p id="confirmation" class="status" role="status" hidden></p>
+    </form>
+  </main>
+  <footer class="site-footer">
+    <p>14 Harbor Lane &middot; Mon to Sat, 8am to 6pm &middot; (555) 010-4400</p>
+  </footer>
+</body>
+</html>
