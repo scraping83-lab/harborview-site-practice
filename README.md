@@ -12,3 +12,5 @@ The static site of Harborview Clinic (four pages in `site/`, no build step, plai
 ![Home](screenshots/home.png)
 ![Services](screenshots/services.png)
 ![Book an appointment](screenshots/book.png)
+
+Smoke tests run in CI on every pull request and push; the live site is captured nightly.
